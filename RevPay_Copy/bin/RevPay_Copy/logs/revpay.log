@@ -1,0 +1,133 @@
+2026-02-07 15:16:59 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 15:16:59 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 15:16:59 [main] WARN  com.quickpay.service.AuthService - User already exists (Email/Phone/Username): arunkumar10@gmail.com
+2026-02-07 15:17:39 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 15:18:05 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 15:18:50 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 15:18:51 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 15:20:50 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 15:20:50 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 15:20:50 [main] WARN  com.quickpay.service.AuthService - User already exists (Email/Phone/Username): raghul18@gmail.com
+2026-02-07 16:05:38 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 16:05:38 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 16:05:38 [main] WARN  com.quickpay.service.AuthService - User already exists (Email/Phone/Username): arunkumar10@gmail.com
+2026-02-07 16:20:43 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 16:20:43 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 16:20:43 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 16:20:44 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 16:20:44 [main] INFO  com.quickpay.repository.UserRepository - User registered successfully: ankitanilekar20@gmail.com
+2026-02-07 16:20:44 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 16:20:44 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 16:20:44 [main] INFO  com.quickpay.repository.WalletRepository - Wallet created for user ID: 6
+2026-02-07 16:21:45 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 16:21:45 [main] INFO  com.quickpay.service.AuthService - User logged in: ankitanilekar20@gmail.com
+2026-02-07 19:19:11 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 19:19:11 [main] INFO  com.quickpay.service.AuthService - User logged in: saikumarpatil31@gmail.com
+2026-02-07 19:30:36 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 19:30:37 [main] INFO  com.quickpay.service.AuthService - User logged in: sakthivel17@gmail.com
+2026-02-07 19:30:46 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 19:31:06 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 19:31:06 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 19:31:06 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 19:31:07 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 19:31:07 [main] INFO  com.quickpay.repository.UserRepository - User registered successfully: test1770472865868@test.com
+2026-02-07 19:31:07 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 19:31:07 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 19:31:07 [main] INFO  com.quickpay.repository.WalletRepository - Wallet created for user ID: 7
+2026-02-07 19:31:07 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully.
+2026-02-07 19:31:08 [main] INFO  com.quickpay.service.AuthService - User logged in: test1770472865868@test.com
+2026-02-08 15:25:01 [main] ERROR com.quickpay.repository.DBConnection - Database connection failed: Access denied for user 'root'@'localhost' (using password: YES)
+2026-02-08 15:27:20 [main] ERROR com.quickpay.repository.DBConnection - Database connection failed: Access denied for user 'root'@'localhost' (using password: YES)
+2026-02-08 15:37:34 [main] ERROR com.quickpay.repository.DBConnection - Database connection failed: Access denied for user 'root'@'localhost' (using password: YES)
+2026-02-08 15:42:53 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 15:42:54 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 15:42:54 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 15:42:55 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 15:42:55 [main] INFO  com.quickpay.repository.UserRepository - User registered successfully: test1770545572134@test.com
+2026-02-08 15:42:55 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 15:42:55 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 15:42:55 [main] INFO  com.quickpay.repository.WalletRepository - Wallet created for user ID: 6
+2026-02-08 15:42:55 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 15:42:56 [main] INFO  com.quickpay.service.AuthService - User logged in: test1770545572134@test.com
+2026-02-08 15:51:55 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 15:51:56 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 15:51:56 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 15:51:57 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 15:51:57 [main] INFO  com.quickpay.repository.UserRepository - User registered successfully: test1770546113696@test.com
+2026-02-08 15:51:57 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 15:51:57 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 15:51:57 [main] INFO  com.quickpay.repository.WalletRepository - Wallet created for user ID: 7
+2026-02-08 15:51:57 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 15:51:58 [main] INFO  com.quickpay.service.AuthService - User logged in: test1770546113696@test.com
+2026-02-08 16:04:37 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 16:05:11 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 16:06:34 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 16:06:34 [main] WARN  com.quickpay.service.AuthService - User already exists (Email/Phone/Username): ankita20@gmail.com
+2026-02-08 16:28:30 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 16:28:31 [main] INFO  com.quickpay.repository.DBConnection - Database connection closed.
+2026-02-08 16:30:12 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 16:30:12 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 16:30:12 [main] WARN  com.quickpay.service.AuthService - User already exists (Email/Phone/Username): abhay72@gmail.com
+2026-02-08 16:32:07 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 16:32:07 [main] INFO  com.quickpay.service.AuthService - User logged in: ankita20@gmail.com
+2026-02-08 16:53:20 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 16:53:21 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 16:53:21 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 16:53:22 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 16:53:22 [main] INFO  com.quickpay.repository.UserRepository - User registered successfully: test1770549799300@test.com
+2026-02-08 16:53:22 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 16:53:22 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 16:53:22 [main] INFO  com.quickpay.repository.WalletRepository - Wallet created for user ID: 8
+2026-02-08 16:53:22 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 16:53:22 [main] INFO  com.quickpay.service.AuthService - User logged in: test1770549799300@test.com
+2026-02-08 17:07:43 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 17:07:44 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 17:07:44 [main] WARN  com.quickpay.service.AuthService - User already exists (Email/Phone/Username): manisha@gmail.com
+2026-02-08 17:08:25 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 17:08:25 [main] INFO  com.quickpay.service.AuthService - User logged in: ankita20@gmail.com
+2026-02-08 17:08:55 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 17:09:05 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 17:09:23 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 17:09:33 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 22:58:21 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 22:58:22 [main] ERROR com.quickpay.util.PLSQLHelper - PL/SQL Error in send_money_proc: ORA-20001: Amount must be positive
+ORA-06512: at "REVPAY_USER.SEND_MONEY_PROC", line 37
+ORA-06512: at "REVPAY_USER.SEND_MONEY_PROC", line 10
+ORA-06512: at line 1
+
+2026-02-08 22:58:22 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 22:58:23 [main] INFO  com.quickpay.repository.UserRepository - User registered successfully: plsql_test_1770571702797@test.com
+2026-02-08 22:58:23 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 22:58:24 [main] INFO  com.quickpay.util.PLSQLHelper - PL/SQL: Successfully added 1000.0 to user 9
+2026-02-08 22:58:24 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 22:58:24 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 22:58:24 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 22:58:25 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 22:58:25 [main] INFO  com.quickpay.repository.UserRepository - User registered successfully: test1770571704145@test.com
+2026-02-08 22:58:25 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 22:58:25 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 22:58:25 [main] INFO  com.quickpay.repository.WalletRepository - Wallet created for user ID: 10
+2026-02-08 22:58:26 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 22:58:26 [main] INFO  com.quickpay.service.AuthService - User logged in: test1770571704145@test.com
+2026-02-08 23:09:43 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 23:09:44 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 23:09:44 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 23:09:45 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 23:09:45 [main] INFO  com.quickpay.repository.UserRepository - User registered successfully: test1770572381357@test.com
+2026-02-08 23:09:45 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 23:09:45 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 23:09:45 [main] INFO  com.quickpay.repository.WalletRepository - Wallet created for user ID: 11
+2026-02-08 23:09:45 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 23:09:46 [main] INFO  com.quickpay.service.AuthService - User logged in: test1770572381357@test.com
+2026-02-08 23:09:47 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 23:09:47 [main] ERROR com.quickpay.util.PLSQLHelper - PL/SQL Error in send_money_proc: ORA-20001: Amount must be positive
+ORA-06512: at "REVPAY_USER.SEND_MONEY_PROC", line 37
+ORA-06512: at "REVPAY_USER.SEND_MONEY_PROC", line 10
+ORA-06512: at line 1
+
+2026-02-08 23:09:47 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 23:09:47 [main] INFO  com.quickpay.repository.UserRepository - User registered successfully: plsql_test_1770572387837@test.com
+2026-02-08 23:09:48 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 23:09:48 [main] INFO  com.quickpay.util.PLSQLHelper - PL/SQL: Successfully added 1000.0 to user 12
+2026-02-08 23:11:15 [main] INFO  com.quickpay.repository.DBConnection - Database connected successfully (Oracle).
+2026-02-08 23:11:16 [main] INFO  com.quickpay.service.AuthService - User logged in: ankita20@gmail.com
